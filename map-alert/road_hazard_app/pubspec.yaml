@@ -1,0 +1,29 @@
+name: road_hazard_app
+description: 자전거·전동킥보드 노면 위험 지도 앱 (캡스톤디자인 5조)
+publish_to: 'none'
+version: 0.2.0+2
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_map: ^8.0.0          # 지도 (OpenStreetMap)
+  latlong2: ^0.9.1             # 위도·경도, 거리·방위 계산
+  http: ^1.2.2                 # 서버 통신
+  geolocator: ^13.0.1          # 내 위치·속도·방향
+  image_picker: ^1.1.2         # 제보 사진 촬영
+  shared_preferences: ^2.3.2   # 설정·알림 기록·보내지 못한 제보 저장
+  flutter_tts: ^4.2.0          # 음성 예고 ("100미터 앞 포트홀")
+  wakelock_plus: ^1.2.8        # 주행 중 화면 꺼짐 방지
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/rides/
